@@ -114,12 +114,14 @@ export default function Terminal() {
           <div className="bg-gray-900 border border-gray-700 rounded-lg shadow-2xl shadow-green-400/10 p-4">
             <div className="flex items-center gap-3 relative">
               <TerminalIcon className="w-5 h-5 text-green-400 shrink-0" />
-              <span className="text-green-400 font-mono text-sm">guest@portfolio:~$</span>
+              <span className="text-green-400 font-mono text-sm">
+                guest@portfolio:~$
+              </span>
 
               <div className="flex-1 relative">
                 <AnimatePresence>
                   {showMenu && filteredCommands.length > 0 && (
-                    <CommandMenu                      
+                    <CommandMenu
                       commands={filteredCommands}
                       onSelect={handleCommand}
                       selectedIndex={selectedMenuIndex}
@@ -148,8 +150,6 @@ export default function Terminal() {
                     _
                   </motion.span>
                 )}
-
-            
               </div>
             </div>
             <div className="mt-3 pt-3 border-t border-gray-800 flex items-center justify-between text-xs text-gray-500 font-mono">
@@ -161,10 +161,15 @@ export default function Terminal() {
 
         <div className="fixed top-0 left-0 w-full h-1 bg-gradient-to-r from-green-400 via-blue-400 to-purple-400 opacity-50"></div>
         <div className="text-center text-gray-500 text-sm mt-4">
-          <a href="https://github.com/janranostaj/portfolio-terminal" target="_blank" rel="noopener noreferrer" className="underline">
-          Built with React & Tailwind</a>
-        </div>  
-
+          <a
+            href="https://github.com/ranostaj/portfolio"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline"
+          >
+            Built with React & Tailwind
+          </a>
+        </div>
       </div>
     </div>
   );
